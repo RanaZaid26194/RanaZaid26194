@@ -84,6 +84,8 @@ INFO = [
     ("",         "in-browser doc checks, built at Hack Nation's 6th Hackathon", "muted"),
     ("Nusxa",    "AI medication companion for prescriptions and reminders", "warn"),
     ("",         "React Native + Expo · EN/UR · Alibaba Cloud AI Hackathon", "muted"),
+    ("Nusuk Keys", "Community directory of Nusuk Umrah challenge keys", "warn"),
+    ("",         "Next.js + Supabase · 4 languages with RTL · PWA", "muted"),
     ("__blank__", "", ""),
     # ("__section__", "~/highlights", ""),
     # (add awards here when ready)

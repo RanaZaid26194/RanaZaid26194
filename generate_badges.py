@@ -84,6 +84,15 @@ NUSXA_ICON = dict(
     d="M 388,24 L 374,14 L 364,9 L 347,3 L 338,1 L 331,1 L 330,0 L 309,0 L 308,1 L 295,2 L 278,7 L 258,17 L 244,27 L 229,42 L 226,43 L 224,47 L 167,104 L 158,111 L 156,115 L 25,245 L 14,261 L 8,273 L 3,287 L 0,301 L 0,328 L 5,349 L 7,351 L 7,354 L 13,366 L 27,386 L 40,399 L 43,400 L 45,403 L 49,404 L 58,411 L 63,412 L 72,417 L 77,418 L 80,420 L 85,420 L 89,422 L 101,423 L 102,424 L 116,424 L 117,425 L 122,423 L 138,421 L 154,416 L 170,408 L 188,395 L 207,377 L 287,297 L 288,298 L 287,297 L 295,289 L 296,290 L 295,289 L 364,222 L 374,211 L 375,212 L 374,211 L 395,191 L 410,172 L 420,152 L 424,140 L 427,124 L 427,96 L 421,71 L 413,54 L 402,38 Z M 38,292 L 45,291 L 49,293 L 52,297 L 52,304 L 51,305 L 52,326 L 56,338 L 64,351 L 76,363 L 82,367 L 99,374 L 113,376 L 118,382 L 118,387 L 113,393 L 104,394 L 84,389 L 66,379 L 47,360 L 37,342 L 32,325 L 32,316 L 31,315 L 32,302 L 34,296 Z M 340,20 L 357,26 L 373,36 L 389,52 L 398,66 L 405,84 L 408,99 L 408,123 L 407,124 L 406,134 L 401,149 L 397,157 L 385,174 L 284,274 L 188,180 L 152,143 L 255,41 L 268,32 L 282,25 L 298,20 L 310,19 L 311,18 L 328,18 L 329,19 Z",
 )
 
+NUSUK_ICON = dict(
+    view_box=(24, 24),
+    # a simple key silhouette i drew by hand, ring with a hole on the left,
+    # shaft going right with two teeth hanging off it. the hole is wound the
+    # opposite way on purpose so it cuts out of the ring under the default
+    # fill rule instead of getting painted over.
+    d="M7 7a5 5 0 1 1 0 10a5 5 0 1 1 0-10Z M7 9.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 1 0 0-5Z M11.5 11L22 11L22 13L11.5 13Z M17 13L19 13L19 16L17 16Z M20.5 13L22 13L22 15L20.5 15Z",
+)
+
 # This is the actual list of badges that get rendered. Each entry needs a
 # short key used in the output filename, the visible label text, the link
 # it should point to, and either an icon dictionary from above or a mono
@@ -100,6 +109,7 @@ BADGES = [
     dict(key="dockit",   label="DocKit",   url="https://the-dockit.vercel.app",              icon=DOCKIT_ICON, mono=None),
     dict(key="nusxa",    label="Nusxa",    url="https://github.com/abdulwahabnauman/Nusxa/releases/latest", icon=NUSXA_ICON, mono=None),
     dict(key="kafin",    label="Kafin",    url="https://kafin.netlify.app",                  icon=KAFIN_ICON, mono=None),
+    dict(key="nusuk",    label="Nusuk Keys", url="https://keys-nusuk.vercel.app",            icon=NUSUK_ICON, mono=None),
 ]
 
 # These constants control the shared geometry of every badge, so they all

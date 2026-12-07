@@ -40,6 +40,8 @@
 <a href="https://the-dockit.vercel.app#gh-light-mode-only"><img src="assets/badge_dockit_light.svg#gh-light-mode-only" height="32" alt="DocKit"></a>
 <a href="https://github.com/abdulwahabnauman/Nusxa/releases/latest#gh-dark-mode-only"><img src="assets/badge_nusxa_dark.svg#gh-dark-mode-only" height="32" alt="Nusxa"></a>
 <a href="https://github.com/abdulwahabnauman/Nusxa/releases/latest#gh-light-mode-only"><img src="assets/badge_nusxa_light.svg#gh-light-mode-only" height="32" alt="Nusxa"></a>
+<a href="https://keys-nusuk.vercel.app#gh-dark-mode-only"><img src="assets/badge_nusuk_dark.svg#gh-dark-mode-only" height="32" alt="Nusuk Keys"></a>
+<a href="https://keys-nusuk.vercel.app#gh-light-mode-only"><img src="assets/badge_nusuk_light.svg#gh-light-mode-only" height="32" alt="Nusuk Keys"></a>
 
 </div>
 
